@@ -1,0 +1,8 @@
+# Install the CUDA build of PyTorch and torchvision first (see README).
+sam3 @ git+https://github.com/facebookresearch/sam3.git@11dec2936de97f2857c1f76b66d982d5a001155d
+setuptools<82
+einops
+decord
+psutil
+pycocotools
+scipy
